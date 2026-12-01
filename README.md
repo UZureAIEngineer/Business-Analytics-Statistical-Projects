@@ -58,3 +58,16 @@ Author background: 12 years in Data Analytics across FMCG, Retail, Banking, and 
 - **BI:** Power BI / Excel for dashboarding (concepts applied in notebooks)
 
 ## Structure
+
+
+
+---
+
+## Author
+
+**Umesh Manik Zure**
+Senior Data Analyst / Business Intelligence Analyst
+14 years in Data Analytics — FMCG, Retail, Banking, Manufacturing & Pharma
+
+- 【entity-GitHub¦canonical_name=GitHub】: [【entity-github¦canonical_name=GitHub】.com/your-username](https://github.com/your-username)
+- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
