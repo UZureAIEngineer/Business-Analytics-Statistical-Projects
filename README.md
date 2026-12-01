@@ -89,5 +89,5 @@ Business-Analytics-Statistical-Projects/
 Senior Data Analyst / Business Intelligence Analyst
 14 years in Data Analytics — FMCG, Retail, Banking, Manufacturing & Pharma
 
-- 【entity-GitHub¦canonical_name=GitHub】: [【entity-github¦canonical_name=GitHub】.com/your-username](https://github.com/your-username)
+- 【GitHub: [[【entity-github¦canonical_name=GitHub】.com/your-username](https://github.com/your-username](https://www.linkedin.com/in/umesh-zure-aab24218b/))
 - LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
