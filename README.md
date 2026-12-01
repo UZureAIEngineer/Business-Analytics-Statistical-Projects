@@ -64,26 +64,40 @@ Business-Analytics-Statistical-Projects/
 ├── README.md (this file)
 
 ├── Marketing-AB Testing + Campaign Regression/
+
 │ ├── README.md
+
 │ ├── 01_ab_test_analysis.ipynb
+
 │ └── marketing_campaign_data.csv
 
 ├── Finance — Time-Series Forecasting/
+
 │ ├── README.md
+
 │ ├── 02_time_series_forecast.ipynb
+
+
 │ └── sales_monthly_data.csv
 
+
 └── Ops-Quality Analysis/
+
 ├── README.md
+
 ├── 03_ops_analysis.ipynb
+
 └── ops_quality_data.csv
+
 
 
 ---
 
 
 ## Key Principle
+
 > Statistics is not the output. The business decision is the output.
+
 > Every project ends with a Recommendation, not just a p-value.
 
 
