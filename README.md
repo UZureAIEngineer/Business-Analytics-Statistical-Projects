@@ -105,7 +105,9 @@ Business-Analytics-Statistical-Projects/
 ## Author
 
 **Umesh Manik Zure**
+
 Senior Data Analyst / Business Intelligence Analyst
+
 14 years in Data Analytics — FMCG, Retail, Banking, Manufacturing & Pharma
 
 - GitHub:
