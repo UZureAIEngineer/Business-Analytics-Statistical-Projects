@@ -12,7 +12,7 @@ Each project follows the same structure used in Senior Data Analyst / BI roles:
 ## Who is this for?
 Hiring Managers, Business Stakeholders, and Data Teams who want to see end-to-end analytics — from data to decision.
 
-Author background: 14 years in Data Analytics across FMCG, Retail, Banking, and Manufacturing — Nielsen RMS / Scantrack, ETL, SQL, Python, Power BI, SAS, Campaign Analytics, and Connected EV Battery telemetry.
+Author background: 14 years in Data Analytics across FMCG, Retail, Banking, Pharma and Manufacturing — Nielsen RMS / Scan track, ETL, SQL, Python, Power BI, SAS, Campaign Analytics, and Connected EV Battery telemetry.
 
 ## Projects
 
